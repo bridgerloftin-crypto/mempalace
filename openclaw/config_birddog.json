@@ -1,0 +1,18 @@
+{
+  "palace_path": "/Users/birddog/.mempalace/palace",
+  "collection_name": "mempalace_drawers",
+  "topic_wings": [
+    "social",
+    "listings",
+    "marketing",
+    "technical",
+    "identity"
+  ],
+  "hall_keywords": {
+    "social": ["post", "caption", "instagram", "facebook", "photo", "engagement", "schedule"],
+    "listings": ["listing", "property", "mls", "house", "price", "address", "zillow"],
+    "marketing": ["brand", "voice", "campaign", "audience", "content", "boost"],
+    "technical": ["code", "script", "api", "error", "bot", "daemon", "cron"],
+    "identity": ["jennifer", "waverly", "coldwell", "upchurch", "athens"]
+  }
+}
